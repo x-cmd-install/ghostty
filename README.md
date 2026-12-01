@@ -14,15 +14,15 @@ x install ghostty
 
 ## Code insight
 
-Total: **441,910** lines of code across **1156** files in the top 5 languages.
+Total: **443,611** lines of code across **1164** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Zig | 289,997 | 66,566 | 50,717 | 838 |
+| Zig | 291,691 | 66,832 | 51,063 | 845 |
 | CHeader | 44,974 | 18,896 | 4,934 | 74 |
-| Cpp | 32,623 | 6,931 | 4,332 | 10 |
+| Cpp | 32,629 | 6,931 | 4,335 | 11 |
 | Swift | 27,077 | 5,822 | 5,626 | 200 |
-| Json | 19,470 | 0 | 0 | 34 |
+| Json | 19,471 | 0 | 0 | 34 |
 
 ## Source
 
@@ -33,26 +33,26 @@ Total: **441,910** lines of code across **1156** files in the top 5 languages.
 ## Release
 
 - **Latest**: `tip`
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-01
 
 ## Popularity
 
-- **Stars**: 64,631 · **Forks**: 3,983 · **Open issues**: 2,302 · **Contributors**: 654
+- **Stars**: 64,679 · **Forks**: 3,988 · **Open issues**: 2,302 · **Contributors**: 657
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 5123 · **Open PRs**: 120 · **Closed issues**: 2159 · **Open issues**: 143 · **Commits**: 19006
+- **Releases**: 1 · **Merged PRs**: 5132 · **Open PRs**: 124 · **Closed issues**: 2159 · **Open issues**: 143 · **Commits**: 19044
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 182 | 32 | 4 | 9 | 311 |
-| last60d | 2026-10-01 | 0 | 366 | 59 | 17 | 14 | 871 |
-| 90d | 2026-09-01 | 0 | 513 | 71 | 24 | 19 | 1238 |
-| last180d | 2026-06-03 | 0 | 1012 | 91 | 84 | 25 | 2729 |
-| 360d | 2025-12-05 | 0 | 2013 | 117 | 350 | 58 | 5877 |
-| last720d | 2024-12-10 | 0 | 3606 | 120 | 1031 | 114 | 10808 |
+| 30d | 2026-11-01 | 0 | 178 | 36 | 4 | 9 | 342 |
+| last60d | 2026-10-02 | 0 | 370 | 64 | 16 | 14 | 913 |
+| 90d | 2026-09-02 | 0 | 512 | 76 | 24 | 19 | 1284 |
+| last180d | 2026-06-04 | 0 | 1021 | 95 | 83 | 25 | 2789 |
+| 360d | 2025-12-06 | 0 | 2021 | 121 | 350 | 58 | 5939 |
+| last720d | 2024-12-11 | 0 | 3608 | 124 | 1030 | 113 | 10842 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for ghostty lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:48:19Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:25:17Z._
