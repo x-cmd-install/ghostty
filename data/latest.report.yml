@@ -2,29 +2,29 @@ about:
   description: "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration."
   license: MIT
   homepage: https://ghostty.org
-  head: 6956bc6
+  head: 3e18912
   archived: false
   latestVersion: "tip"
   latestRelease: ""
   latestPrerelease: "tip"
-  collectedAt: 2026-12-03T00:27:42Z
+  collectedAt: 2026-12-04T03:37:40Z
 timeline:
   created: 2022-03-29
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-03
   lastVersion: 2022-11-17
   lastRelease: 
   lastPrerelease: 2022-11-17
 popularity:
-  star: 64736
-  watcher: 211
-  fork: 3998
+  star: 64813
+  watcher: 210
+  fork: 4004
   release: 1
-  contributor: 657
-  pullRequest: 6130
-  issue: 2305
+  contributor: 658
+  pullRequest: 6142
+  issue: 2311
 language:
-  Zig: 14721846
-  Swift: 1467725
+  Zig: 14725009
+  Swift: 1469249
   C: 1212881
   C++: 746002
   Shell: 112477
@@ -43,71 +43,71 @@ language:
   Objective-C: 3523
   Dockerfile: 1208
   Makefile: 731
-totalBytes: 18616065
+totalBytes: 18620752
 recent:
   last30d:
-    since: 2026-11-03
+    since: 2026-11-04
     release: 0
-    mergedPR: 151
-    openPR: 39
-    closedIssue: 4
-    openIssue: 12
-    commit: 343
+    mergedPR: 144
+    openPR: 48
+    closedIssue: 3
+    openIssue: 18
+    commit: 347
   last60d:
-    since: 2026-10-04
+    since: 2026-10-05
     release: 0
-    mergedPR: 362
-    openPR: 67
+    mergedPR: 364
+    openPR: 74
     closedIssue: 16
-    openIssue: 17
-    commit: 915
+    openIssue: 23
+    commit: 922
   last90d:
-    since: 2026-09-04
+    since: 2026-09-05
     release: 0
-    mergedPR: 505
-    openPR: 79
+    mergedPR: 508
+    openPR: 87
     closedIssue: 23
-    openIssue: 22
-    commit: 1286
-  last180d:
-    since: 2026-06-06
-    release: 0
-    mergedPR: 1018
-    openPR: 97
-    closedIssue: 82
     openIssue: 27
-    commit: 2791
-  last360d:
-    since: 2025-12-08
+    commit: 1299
+  last180d:
+    since: 2026-06-07
     release: 0
-    mergedPR: 2014
-    openPR: 125
+    mergedPR: 1020
+    openPR: 105
+    closedIssue: 81
+    openIssue: 33
+    commit: 2804
+  last360d:
+    since: 2025-12-09
+    release: 0
+    mergedPR: 2017
+    openPR: 133
     closedIssue: 350
-    openIssue: 61
-    commit: 5941
+    openIssue: 67
+    commit: 5954
   last720d:
-    since: 2024-12-13
+    since: 2024-12-14
     release: 0
     mergedPR: 3595
-    openPR: 128
+    openPR: 136
     closedIssue: 1023
-    openIssue: 116
-    commit: 10796
+    openIssue: 122
+    commit: 10789
 total:
   release: 1
-  mergedPR: 5133
-  openPR: 128
+  mergedPR: 5136
+  openPR: 136
   closedIssue: 2159
-  openIssue: 146
-  commit: 19046
+  openIssue: 152
+  commit: 19058
 ---
 path: /home/runner/.x-repo/github.com/ghostty-org/ghostty
-collectedAt: 2026-12-03T00:28:12Z
+collectedAt: 2026-12-04T03:37:52Z
 loc:
   Zig:
-    code: 291691
-    comments: 66840
-    blanks: 51063
+    code: 291742
+    comments: 66869
+    blanks: 51074
     files: 845
   CHeader:
     code: 44974
@@ -120,9 +120,9 @@ loc:
     blanks: 4335
     files: 11
   Swift:
-    code: 27077
-    comments: 5822
-    blanks: 5626
+    code: 27101
+    comments: 5829
+    blanks: 5630
     files: 200
   Json:
     code: 19471
@@ -245,9 +245,9 @@ loc:
     blanks: 949
     files: 249
 total:
-  code: 445240
-  comments: 117765
-  blanks: 71758
+  code: 445315
+  comments: 117801
+  blanks: 71773
   files: 1687
 ---
 
