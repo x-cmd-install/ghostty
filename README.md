@@ -14,7 +14,7 @@ x install ghostty
 
 ## Code insight
 
-Total: **448,024** lines of code across **1168** files in the top 5 languages.
+Total: **448,023** lines of code across **1168** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -33,26 +33,26 @@ Total: **448,024** lines of code across **1168** files in the top 5 languages.
 ## Release
 
 - **Latest**: `tip`
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-16
 
 ## Popularity
 
-- **Stars**: 65,193 · **Forks**: 4,072 · **Open issues**: 2,324 · **Contributors**: 666
+- **Stars**: 65,220 · **Forks**: 4,075 · **Open issues**: 2,324 · **Contributors**: 666
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 5209 · **Open PRs**: 134 · **Closed issues**: 2172 · **Open issues**: 152 · **Commits**: 19171
+- **Releases**: 1 · **Merged PRs**: 5210 · **Open PRs**: 135 · **Closed issues**: 2172 · **Open issues**: 152 · **Commits**: 19173
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 142 | 44 | 11 | 13 | 264 |
-| last60d | 2026-10-16 | 0 | 354 | 67 | 24 | 25 | 809 |
-| 90d | 2026-09-16 | 0 | 544 | 85 | 33 | 26 | 1274 |
-| last180d | 2026-06-18 | 0 | 1079 | 104 | 85 | 34 | 2880 |
-| 360d | 2025-12-20 | 0 | 2038 | 130 | 351 | 65 | 5813 |
-| last720d | 2024-12-25 | 0 | 3606 | 134 | 996 | 117 | 10725 |
+| 30d | 2026-11-16 | 0 | 139 | 44 | 11 | 13 | 266 |
+| last60d | 2026-10-17 | 0 | 354 | 68 | 24 | 25 | 811 |
+| 90d | 2026-09-17 | 0 | 540 | 85 | 33 | 26 | 1276 |
+| last180d | 2026-06-19 | 0 | 1076 | 105 | 85 | 34 | 2882 |
+| 360d | 2025-12-21 | 0 | 2033 | 131 | 349 | 65 | 5815 |
+| last720d | 2024-12-26 | 0 | 3600 | 135 | 972 | 116 | 10716 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for ghostty lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:34:37Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T16:16:23Z._
