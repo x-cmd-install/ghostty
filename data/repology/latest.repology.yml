@@ -1,40 +1,58 @@
-- repo: nix_stable_24_11
+- repo: manjaro_unstable
+  subrepo: extra
   srcname: ghostty
-  visiblename: ghostty
-  version: 1.1.3
-  origversion: null
-  status: outdated
-  summary: Fast, native, feature-rich terminal emulator pushing modern features
-  maintainers:
-    - jeff@ocjtech.us
-    - hi@pluie.me
-    - getchoo@tuta.io
-  licenses:
-    - MIT
-- repo: freebsd
-  srcname: x11/ghostty
-  binname: ghostty
-  visiblename: x11/ghostty
-  version: 1.3.1
-  origversion: 1.3.1_4
-  status: outdated
-  summary: Fast, native and feature-rich terminal emulator with GPU acceleration
-  maintainers:
-    - slowdive@me.com
-  categories:
-    - x11
-- repo: aosc
-  srcname: app-utils/ghostty
   binname: ghostty
   visiblename: ghostty
   version: 1.4.0
-  origversion: null
+  origversion: 1.4.0-2
   status: newest
-  summary: GPU-accelerated terminal emulator
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - utils
+  summary: Fast, native, feature-rich terminal emulator pushing modern features
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: ghostty
+  binname: ghostty-shell-integration
+  visiblename: ghostty-shell-integration
+  version: 1.4.0
+  origversion: 1.4.0-2
+  status: newest
+  summary: Shell integration scripts for ghostty
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: ghostty
+  binname: ghostty-nautilus
+  visiblename: ghostty-nautilus
+  version: 1.4.0
+  origversion: 1.4.0-2
+  status: newest
+  summary: Open in Ghostty for GNOME Files
+  licenses:
+    - GPL-2.0-or-later
+- repo: artix
+  subrepo: galaxy
+  srcname: ghostty
+  binname: ghostty
+  visiblename: ghostty
+  version: 1.4.0
+  origversion: 1.4.0-2
+  status: newest
+  summary: Fast, native, feature-rich terminal emulator pushing modern features
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: ghostty
+  binname: ghostty-nautilus
+  visiblename: ghostty-nautilus
+  version: 1.4.0
+  origversion: 1.4.0-2
+  status: newest
+  summary: Open in Ghostty for GNOME Files
+  licenses:
+    - GPL-2.0-or-later
 - repo: aerynos
   srcname: ghostty
   visiblename: ghostty
@@ -49,8 +67,8 @@
   srcname: ghostty
   binname: ghostty
   visiblename: ghostty
-  version: 1.4.0_git20261104
-  origversion: 1.4.0_git20261104-r0
+  version: 1.4.0_git20261209
+  origversion: 1.4.0_git20261209-r0
   status: ignored
   summary: Fast, feature-rich, and cross-platform terminal emulator
   maintainers:
@@ -62,8 +80,8 @@
   srcname: ghostty
   binname: ghostty-bash-completion
   visiblename: ghostty-bash-completion
-  version: 1.4.0_git20261104
-  origversion: 1.4.0_git20261104-r0
+  version: 1.4.0_git20261209
+  origversion: 1.4.0_git20261209-r0
   status: ignored
   summary: Bash completions for ghostty
   maintainers:
@@ -75,8 +93,8 @@
   srcname: ghostty
   binname: ghostty-dev
   visiblename: ghostty-dev
-  version: 1.4.0_git20261104
-  origversion: 1.4.0_git20261104-r0
+  version: 1.4.0_git20261209
+  origversion: 1.4.0_git20261209-r0
   status: ignored
   summary: Fast, feature-rich, and cross-platform terminal emulator (development files)
   maintainers:
@@ -88,8 +106,8 @@
   srcname: ghostty
   binname: ghostty-doc
   visiblename: ghostty-doc
-  version: 1.4.0_git20261104
-  origversion: 1.4.0_git20261104-r0
+  version: 1.4.0_git20261209
+  origversion: 1.4.0_git20261209-r0
   status: ignored
   summary: Fast, feature-rich, and cross-platform terminal emulator (documentation)
   maintainers:
@@ -101,8 +119,8 @@
   srcname: ghostty
   binname: ghostty-fish-completion
   visiblename: ghostty-fish-completion
-  version: 1.4.0_git20261104
-  origversion: 1.4.0_git20261104-r0
+  version: 1.4.0_git20261209
+  origversion: 1.4.0_git20261209-r0
   status: ignored
   summary: Fish completions for ghostty
   maintainers:
@@ -114,12 +132,23 @@
   srcname: ghostty
   binname: ghostty-libs
   visiblename: ghostty-libs
-  version: 1.4.0_git20261104
-  origversion: 1.4.0_git20261104-r0
+  version: 1.4.0_git20261209
+  origversion: 1.4.0_git20261209-r0
   status: ignored
   summary: Fast, feature-rich, and cross-platform terminal emulator (libraries)
   maintainers:
     - lauren@selfisekai.rocks
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: ghostty
+  binname: ghostty-terminfo
+  visiblename: ghostty-terminfo
+  version: 1.4.0
+  origversion: 1.4.0-2
+  status: newest
+  summary: Terminfo for ghostty
   licenses:
     - MIT
 - repo: alpine_edge
@@ -127,8 +156,8 @@
   srcname: ghostty
   binname: ghostty-zsh-completion
   visiblename: ghostty-zsh-completion
-  version: 1.4.0_git20261104
-  origversion: 1.4.0_git20261104-r0
+  version: 1.4.0_git20261209
+  origversion: 1.4.0_git20261209-r0
   status: ignored
   summary: Zsh completions for ghostty
   maintainers:
@@ -154,28 +183,18 @@
     - MIT
   categories:
     - Terminals
-- repo: arch
-  subrepo: extra
-  srcname: ghostty
+- repo: aosc
+  srcname: app-utils/ghostty
   binname: ghostty
   visiblename: ghostty
   version: 1.4.0
-  origversion: 1.4.0-2
+  origversion: null
   status: newest
-  summary: Fast, native, feature-rich terminal emulator pushing modern features
-  licenses:
-    - MIT
-- repo: arch
-  subrepo: extra
-  srcname: ghostty
-  binname: ghostty-shell-integration
-  visiblename: ghostty-shell-integration
-  version: 1.4.0
-  origversion: 1.4.0-2
-  status: newest
-  summary: Shell integration scripts for ghostty
-  licenses:
-    - MIT
+  summary: GPU-accelerated terminal emulator
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - utils
 - repo: arch
   subrepo: extra
   srcname: ghostty
@@ -198,6 +217,28 @@
   summary: Open in Ghostty for GNOME Files
   licenses:
     - GPL-2.0-or-later
+- repo: arch
+  subrepo: extra
+  srcname: ghostty
+  binname: ghostty
+  visiblename: ghostty
+  version: 1.4.0
+  origversion: 1.4.0-2
+  status: newest
+  summary: Fast, native, feature-rich terminal emulator pushing modern features
+  licenses:
+    - MIT
+- repo: arch
+  subrepo: extra
+  srcname: ghostty
+  binname: ghostty-shell-integration
+  visiblename: ghostty-shell-integration
+  version: 1.4.0
+  origversion: 1.4.0-2
+  status: newest
+  summary: Shell integration scripts for ghostty
+  licenses:
+    - MIT
 - repo: aur
   srcname: ghostty-git
   binname: ghostty-git
@@ -249,12 +290,12 @@
 - repo: artix
   subrepo: galaxy
   srcname: ghostty
-  binname: ghostty
-  visiblename: ghostty
+  binname: ghostty-terminfo
+  visiblename: ghostty-terminfo
   version: 1.4.0
   origversion: 1.4.0-2
   status: newest
-  summary: Fast, native, feature-rich terminal emulator pushing modern features
+  summary: Terminfo for ghostty
   licenses:
     - MIT
 - repo: artix
@@ -279,17 +320,6 @@
   summary: Shell integration scripts for ghostty
   licenses:
     - MIT
-- repo: artix
-  subrepo: galaxy
-  srcname: ghostty
-  binname: ghostty-terminfo
-  visiblename: ghostty-terminfo
-  version: 1.4.0
-  origversion: 1.4.0-2
-  status: newest
-  summary: Terminfo for ghostty
-  licenses:
-    - MIT
 - repo: chromebrew
   srcname: ghostty
   visiblename: ghostty
@@ -312,6 +342,18 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+- repo: freebsd
+  srcname: x11/ghostty
+  binname: ghostty
+  visiblename: x11/ghostty
+  version: 1.3.1
+  origversion: 1.3.1_4
+  status: outdated
+  summary: Fast, native and feature-rich terminal emulator with GPU acceleration
+  maintainers:
+    - slowdive@me.com
+  categories:
+    - x11
 - repo: gentoo
   srcname: gui-terms/ghostty
   visiblename: gui-terms/ghostty
@@ -443,22 +485,6 @@
     - MPL-2.0
   categories:
     - x11-terms
-- repo: openmandriva_cooker
-  subrepo: unsupported/release
-  srcname: ghostty
-  binnames:
-    - ghostty
-  visiblename: ghostty
-  version: 1.4.0
-  origversion: 1.4.0-1
-  status: newest
-  summary: Cross-platform terminal emulator
-  maintainers:
-    - bero@lindev.ch
-  licenses:
-    - MIT and Apache-2.0 and CC0-1.0
-  categories:
-    - Graphical desktop/Other
 - repo: liguros_stable
   srcname: x11-terms/ghostty-terminfo
   visiblename: x11-terms/ghostty-terminfo
@@ -476,12 +502,12 @@
 - repo: manjaro_stable
   subrepo: extra
   srcname: ghostty
-  binname: ghostty-shell-integration
-  visiblename: ghostty-shell-integration
+  binname: ghostty-terminfo
+  visiblename: ghostty-terminfo
   version: 1.4.0
-  origversion: 1.4.0-1
+  origversion: 1.4.0-2
   status: newest
-  summary: Shell integration scripts for ghostty
+  summary: Terminfo for ghostty
   licenses:
     - MIT
 - repo: manjaro_stable
@@ -490,7 +516,7 @@
   binname: ghostty-nautilus
   visiblename: ghostty-nautilus
   version: 1.4.0
-  origversion: 1.4.0-1
+  origversion: 1.4.0-2
   status: newest
   summary: Open in Ghostty for GNOME Files
   licenses:
@@ -498,26 +524,15 @@
 - repo: manjaro_stable
   subrepo: extra
   srcname: ghostty
-  binname: ghostty-terminfo
-  visiblename: ghostty-terminfo
-  version: 1.4.0
-  origversion: 1.4.0-1
-  status: newest
-  summary: Terminfo for ghostty
-  licenses:
-    - MIT
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: ghostty
   binname: ghostty
   visiblename: ghostty
   version: 1.4.0
-  origversion: 1.4.0-1
+  origversion: 1.4.0-2
   status: newest
   summary: Fast, native, feature-rich terminal emulator pushing modern features
   licenses:
     - MIT
-- repo: manjaro_testing
+- repo: manjaro_stable
   subrepo: extra
   srcname: ghostty
   binname: ghostty-shell-integration
@@ -531,39 +546,6 @@
 - repo: manjaro_testing
   subrepo: extra
   srcname: ghostty
-  binname: ghostty-terminfo
-  visiblename: ghostty-terminfo
-  version: 1.4.0
-  origversion: 1.4.0-2
-  status: newest
-  summary: Terminfo for ghostty
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: ghostty
-  binname: ghostty
-  visiblename: ghostty
-  version: 1.4.0
-  origversion: 1.4.0-2
-  status: newest
-  summary: Fast, native, feature-rich terminal emulator pushing modern features
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: ghostty
-  binname: ghostty-nautilus
-  visiblename: ghostty-nautilus
-  version: 1.4.0
-  origversion: 1.4.0-2
-  status: newest
-  summary: Open in Ghostty for GNOME Files
-  licenses:
-    - GPL-2.0-or-later
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: ghostty
   binname: ghostty-shell-integration
   visiblename: ghostty-shell-integration
   version: 1.4.0
@@ -572,7 +554,18 @@
   summary: Shell integration scripts for ghostty
   licenses:
     - MIT
-- repo: manjaro_unstable
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: ghostty
+  binname: ghostty-terminfo
+  visiblename: ghostty-terminfo
+  version: 1.4.0
+  origversion: 1.4.0-2
+  status: newest
+  summary: Terminfo for ghostty
+  licenses:
+    - MIT
+- repo: manjaro_testing
   subrepo: extra
   srcname: ghostty
   binname: ghostty
@@ -583,26 +576,17 @@
   summary: Fast, native, feature-rich terminal emulator pushing modern features
   licenses:
     - MIT
-- repo: manjaro_unstable
-  subrepo: extra
+- repo: nix_stable_24_11
   srcname: ghostty
-  binname: ghostty-nautilus
-  visiblename: ghostty-nautilus
-  version: 1.4.0
-  origversion: 1.4.0-2
-  status: newest
-  summary: Open in Ghostty for GNOME Files
-  licenses:
-    - GPL-2.0-or-later
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: ghostty
-  binname: ghostty-terminfo
-  visiblename: ghostty-terminfo
-  version: 1.4.0
-  origversion: 1.4.0-2
-  status: newest
-  summary: Terminfo for ghostty
+  visiblename: ghostty
+  version: 1.1.3
+  origversion: null
+  status: outdated
+  summary: Fast, native, feature-rich terminal emulator pushing modern features
+  maintainers:
+    - jeff@ocjtech.us
+    - hi@pluie.me
+    - getchoo@tuta.io
   licenses:
     - MIT
 - repo: nix_stable_25_05
@@ -735,6 +719,22 @@
     - MIT and Apache-2.0 and CC0-1.0
   categories:
     - Graphical desktop/Other
+- repo: openmandriva_cooker
+  subrepo: unsupported/release
+  srcname: ghostty
+  binnames:
+    - ghostty
+  visiblename: ghostty
+  version: 1.4.0
+  origversion: 1.4.0-1
+  status: newest
+  summary: Cross-platform terminal emulator
+  maintainers:
+    - bero@lindev.ch
+  licenses:
+    - MIT and Apache-2.0 and CC0-1.0
+  categories:
+    - Graphical desktop/Other
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: ghostty
@@ -756,7 +756,7 @@
     - ghostty-lang
   visiblename: ghostty
   version: 1.4.0
-  origversion: 1.4.0-1.3
+  origversion: 1.4.0-1.4
   status: newest
   summary: Cross-platform terminal emulator
   licenses:
@@ -835,7 +835,7 @@
   version: 1.4.0
   origversion: null
   status: newest
-  summary: Fast, feature-rich, GPU-accelerated terminal emulator (GTK4 + X11)
+  summary: Fast, feature-rich, GPU-accelerated terminal emulator
   maintainers:
     - gouranga.das.khulna@gmail.com
 - repo: terra_40
@@ -1805,19 +1805,6 @@
   categories:
     - Unspecified
 - repo: ubuntu_26_04
-  subrepo: resolute-updates/universe
-  srcname: ghostty
-  binnames:
-    - ghostty
-  visiblename: ghostty
-  version: 1.3.0~us1
-  origversion: 1.3.0~us1-0ubuntu1.2
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/utils
-- repo: ubuntu_26_04
   subrepo: resolute/universe
   srcname: ghostty
   binnames:
@@ -1825,6 +1812,19 @@
   visiblename: ghostty
   version: 1.3.0~us1
   origversion: 1.3.0~us1-0ubuntu1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/utils
+- repo: ubuntu_26_04
+  subrepo: resolute-updates/universe
+  srcname: ghostty
+  binnames:
+    - ghostty
+  visiblename: ghostty
+  version: 1.3.0~us1
+  origversion: 1.3.0~us1-0ubuntu1.2
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
