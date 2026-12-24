@@ -37,22 +37,35 @@ Total: **448,839** lines of code across **1168** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 65,406 · **Forks**: 4,113 · **Open issues**: 2,326 · **Contributors**: 668
+- **Stars**: 65,439 · **Forks**: 4,119 · **Open issues**: 2,326 · **Contributors**: 668
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 5236 · **Open PRs**: 150 · **Closed issues**: 2174 · **Open issues**: 152 · **Commits**: 19218
+- **Releases**: 1 · **Merged PRs**: 5237 · **Open PRs**: 152 · **Closed issues**: 2174 · **Open issues**: 152 · **Commits**: 19219
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 143 | 54 | 13 | 11 | 232 |
-| last60d | 2026-10-24 | 0 | 345 | 78 | 20 | 23 | 773 |
-| 90d | 2026-09-24 | 0 | 533 | 98 | 33 | 26 | 1252 |
-| last180d | 2026-06-26 | 0 | 1091 | 119 | 82 | 34 | 2916 |
-| 360d | 2025-12-28 | 0 | 2031 | 146 | 345 | 64 | 5759 |
-| last720d | 2025-01-02 | 0 | 3481 | 150 | 741 | 109 | 10480 |
+| 30d | 2026-11-24 | 0 | 131 | 55 | 13 | 11 | 234 |
+| last60d | 2026-10-25 | 0 | 341 | 79 | 20 | 21 | 775 |
+| 90d | 2026-09-25 | 0 | 526 | 100 | 31 | 26 | 1254 |
+| last180d | 2026-06-27 | 0 | 1092 | 121 | 82 | 34 | 2918 |
+| 360d | 2025-12-29 | 0 | 2026 | 148 | 342 | 63 | 5761 |
+| last720d | 2025-01-03 | 0 | 3464 | 152 | 729 | 105 | 10394 |
+
+## Distribution status
+
+Reported by **143** distros on [repology.org](https://repology.org/project/ghostty). **38** are ✅ on the latest upstream release, **69** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Ubuntu 26.04 LTS | `1.3.0~us1` | ⚠️ outdated |
+| Arch | `1.4.0` | ✅ latest |
+| Nix unstable | `1.4.0` | ✅ latest |
+| Void | `1.1.3` | ⚠️ outdated |
+| Alpine edge | `1.4.0_git20261209` | ignored |
+| openSUSE Tumbleweed | `1.4.0` | ✅ latest |
 
 ## Improve this data
 
@@ -63,4 +76,4 @@ Install metadata for ghostty lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:16:28Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:00:02Z._
