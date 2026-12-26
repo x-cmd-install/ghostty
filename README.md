@@ -37,7 +37,7 @@ Total: **448,839** lines of code across **1168** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 65,460 · **Forks**: 4,120 · **Open issues**: 2,328 · **Contributors**: 668
+- **Stars**: 65,477 · **Forks**: 4,120 · **Open issues**: 2,328 · **Contributors**: 668
 
 ## Totals (cumulative)
 
@@ -47,25 +47,12 @@ Total: **448,839** lines of code across **1168** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 126 | 57 | 13 | 13 | 236 |
-| last60d | 2026-10-26 | 0 | 332 | 82 | 20 | 23 | 777 |
-| 90d | 2026-09-26 | 0 | 521 | 103 | 30 | 27 | 1256 |
-| last180d | 2026-06-28 | 0 | 1091 | 124 | 82 | 36 | 2920 |
-| 360d | 2025-12-30 | 0 | 2021 | 151 | 341 | 65 | 5763 |
-| last720d | 2025-01-04 | 0 | 3458 | 155 | 725 | 107 | 10350 |
-
-## Distribution status
-
-Reported by **143** distros on [repology.org](https://repology.org/project/ghostty). **38** are ✅ on the latest upstream release, **69** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Ubuntu 26.04 LTS | `1.3.0~us1` | ⚠️ outdated |
-| Arch | `1.4.0` | ✅ latest |
-| Nix unstable | `1.4.0` | ✅ latest |
-| Void | `1.1.3` | ⚠️ outdated |
-| Alpine edge | `1.4.0_git20261209` | ignored |
-| openSUSE Tumbleweed | `1.4.0` | ✅ latest |
+| 30d | 2026-11-26 | 0 | 122 | 56 | 13 | 13 | 236 |
+| last60d | 2026-10-27 | 0 | 320 | 80 | 19 | 22 | 777 |
+| 90d | 2026-09-27 | 0 | 519 | 103 | 30 | 27 | 1256 |
+| last180d | 2026-06-29 | 0 | 1090 | 124 | 81 | 36 | 2920 |
+| 360d | 2025-12-31 | 0 | 2020 | 151 | 341 | 65 | 5763 |
+| last720d | 2025-01-05 | 0 | 3448 | 155 | 714 | 106 | 10328 |
 
 ## Improve this data
 
@@ -76,4 +63,4 @@ Install metadata for ghostty lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:23:20Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T07:05:28Z._
