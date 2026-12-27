@@ -33,26 +33,26 @@ Total: **448,839** lines of code across **1168** files in the top 5 languages.
 ## Release
 
 - **Latest**: `tip`
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-27
 
 ## Popularity
 
-- **Stars**: 65,477 · **Forks**: 4,120 · **Open issues**: 2,328 · **Contributors**: 668
+- **Stars**: 65,494 · **Forks**: 4,122 · **Open issues**: 2,328 · **Contributors**: 668
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 5238 · **Open PRs**: 155 · **Closed issues**: 2174 · **Open issues**: 154 · **Commits**: 19220
+- **Releases**: 1 · **Merged PRs**: 5240 · **Open PRs**: 157 · **Closed issues**: 2174 · **Open issues**: 154 · **Commits**: 19223
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 122 | 56 | 13 | 13 | 236 |
-| last60d | 2026-10-27 | 0 | 320 | 80 | 19 | 22 | 777 |
-| 90d | 2026-09-27 | 0 | 519 | 103 | 30 | 27 | 1256 |
-| last180d | 2026-06-29 | 0 | 1090 | 124 | 81 | 36 | 2920 |
-| 360d | 2025-12-31 | 0 | 2020 | 151 | 341 | 65 | 5763 |
-| last720d | 2025-01-05 | 0 | 3448 | 155 | 714 | 106 | 10328 |
+| 30d | 2026-11-27 | 0 | 122 | 58 | 13 | 13 | 164 |
+| last60d | 2026-10-28 | 0 | 314 | 82 | 19 | 22 | 603 |
+| 90d | 2026-09-28 | 0 | 515 | 103 | 30 | 27 | 1136 |
+| last180d | 2026-06-30 | 0 | 1091 | 126 | 81 | 36 | 2848 |
+| 360d | 2026-01-01 | 0 | 2017 | 153 | 341 | 65 | 5701 |
+| last720d | 2025-01-06 | 0 | 3433 | 157 | 706 | 106 | 10294 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for ghostty lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T07:05:28Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:55:38Z._
