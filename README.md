@@ -37,22 +37,22 @@ Total: **449,149** lines of code across **1169** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 65,618 · **Forks**: 4,141 · **Open issues**: 2,330 · **Contributors**: 670
+- **Stars**: 65,632 · **Forks**: 4,140 · **Open issues**: 2,330 · **Contributors**: 670
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 5250 · **Open PRs**: 158 · **Closed issues**: 2176 · **Open issues**: 154 · **Commits**: 19240
+- **Releases**: 1 · **Merged PRs**: 5250 · **Open PRs**: 161 · **Closed issues**: 2176 · **Open issues**: 154 · **Commits**: 19240
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 102 | 51 | 13 | 14 | 183 |
-| last60d | 2026-11-01 | 0 | 290 | 78 | 18 | 23 | 622 |
-| 90d | 2026-10-02 | 0 | 484 | 104 | 30 | 28 | 1157 |
-| last180d | 2026-07-04 | 0 | 1081 | 127 | 76 | 36 | 2869 |
-| 360d | 2026-01-05 | 0 | 2018 | 154 | 338 | 66 | 5722 |
-| last720d | 2025-01-10 | 0 | 3412 | 158 | 696 | 107 | 10203 |
+| 30d | 2026-12-02 | 0 | 100 | 53 | 11 | 14 | 183 |
+| last60d | 2026-11-02 | 0 | 272 | 80 | 18 | 23 | 622 |
+| 90d | 2026-10-03 | 0 | 484 | 107 | 30 | 28 | 1157 |
+| last180d | 2026-07-05 | 0 | 1075 | 130 | 75 | 36 | 2869 |
+| 360d | 2026-01-06 | 0 | 2014 | 157 | 337 | 66 | 5722 |
+| last720d | 2025-01-11 | 0 | 3405 | 161 | 690 | 106 | 10169 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for ghostty lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:41:47Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T08:05:37Z._
